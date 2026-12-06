@@ -1,6 +1,6 @@
-# Multiple Weak Supervision (MWS) — Interactive 5-Step Pipeline
+# Multiple Weak Supervision for Short Text Classification
 
-Faithful implementation of **Chen, Xiu & Ding (2022)** (*"Multiple weak supervision for short text classification"*, Applied Intelligence) with an interactive Fig. 3 flowchart UI across three datasets:
+5-step **Multiple Weak Supervision (MWS)** pipeline for short text classification across three datasets:
 1. **AG News (Base Paper)** — 4 balanced news-title classes (`World`, `Sports`, `Business`, `Sci/Tech`)
 2. **Clickbait** — 2 balanced headline classes (`Non-Clickbait`, `Clickbait`)
 3. **HuffPost (Dynamic)** — Naturally imbalanced multi-class headlines with configurable category count (`K = 2..15`), train scale (`Small`, `Medium`, `Large`), and `Dev` size

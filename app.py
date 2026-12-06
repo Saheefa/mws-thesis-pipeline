@@ -19,7 +19,7 @@ from mws_pipeline import (
 )
 
 st.set_page_config(
-    page_title="MWS Pipeline — Short Text Classification",
+    page_title="Multiple Weak Supervision for Short Text Classification",
     layout="wide",
 )
 
@@ -161,9 +161,9 @@ def main() -> None:
     if "run_history" not in st.session_state:
         st.session_state["run_history"] = []
 
-    st.title("Multiple Weak Supervision (MWS) — Interactive Pipeline")
+    st.title("Multiple Weak Supervision for Short Text Classification")
     st.caption(
-        "Faithful 5-step implementation of Chen, Xiu & Ding (2022) across AG News, Clickbait, and dynamic HuffPost "
+        "5-step MWS pipeline across AG News, Clickbait, and dynamic HuffPost "
         "with selectable knowledge extractors (LDA, TF-IDF, TextRank)."
     )
 
